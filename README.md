@@ -3,27 +3,29 @@
 **English** · [Français](README.fr.md) · [Español](README.es.md)
 
 
-[![Powered by Pathly](https://img.shields.io/badge/Powered%20by-Pathly-0B5FFF?style=flat-square)](https://pathlyhq.com)
-[![Website](https://img.shields.io/badge/Website-pathlyhq.com-111827?style=flat-square)](https://pathlyhq.com)
-[![API docs](https://img.shields.io/badge/API-developers-2563eb?style=flat-square)](https://pathlyhq.com/en/developers)
-[![Start free](https://img.shields.io/badge/Solo-start%20free-16a34a?style=flat-square)](https://pathlyhq.com/en/login?mode=signup)
+[![Powered by Pathly](https://img.shields.io/badge/Powered%20by-Pathly-0B5FFF?style=flat-square)](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms)
+[![Website](https://img.shields.io/badge/Website-pathlyhq.com-111827?style=flat-square)](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms)
+[![API docs](https://img.shields.io/badge/API-developers-2563eb?style=flat-square)](https://pathlyhq.com/en/developers?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms)
+[![Start free](https://img.shields.io/badge/Solo-start%20free-16a34a?style=flat-square)](https://pathlyhq.com/en/login?mode=signup&utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms)
 
-> **Get started in one click.** Create a free account on [Pathly](https://pathlyhq.com) ([sign up](https://pathlyhq.com/en/login?mode=signup)), create an API key in the console, then export `PATHLY_API_TOKEN`. This project is the official bridge to [Pathly monitoring](https://pathlyhq.com) — real-browser and HTTP checks for checkout, login and availability, with data hosted in the EU. Full API reference: [pathlyhq.com/en/developers](https://pathlyhq.com/en/developers).
+> **Get started in one click.** Create a free account on [Pathly](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms) ([sign up](https://pathlyhq.com/en/login?mode=signup&utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms)), create an API key in the console, then export `PATHLY_API_TOKEN`. This project is the official bridge to [Pathly monitoring](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms) — real-browser and HTTP checks for checkout, login and availability, with data hosted in the EU. Full API reference: [pathlyhq.com/en/developers](https://pathlyhq.com/en/developers?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms).
 
-Run the official Terraform / OpenTofu provider **[`pathlyhq/pathly`](https://registry.terraform.io/providers/pathlyhq/pathly)** on the three leading IaC platforms — so [Pathly](https://pathlyhq.com) synthetic monitoring, SLA targets and webhooks live next to your cloud estate.
+**Guides:** [Pathly with Terraform](https://pathlyhq.com/en/developers/terraform?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms) · [Try a Flow on your own site, no account needed](https://pathlyhq.com/en/try-flow?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms)
 
-> Docs: [Pathly](https://pathlyhq.com) · [Developers (EN)](https://pathlyhq.com/en/developers) · [Developers (FR)](https://pathlyhq.com/fr/developers)  
+Run the official Terraform / OpenTofu provider **[`pathlyhq/pathly`](https://registry.terraform.io/providers/pathlyhq/pathly)** on the three leading IaC platforms — so [Pathly](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms) synthetic monitoring, SLA targets and webhooks live next to your cloud estate.
+
+> Docs: [Pathly](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms) · [Developers (EN)](https://pathlyhq.com/en/developers?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms) · [Developers (FR)](https://pathlyhq.com/fr/developers?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms)  
 > English (`README.md`, `docs/*.md`) is the default / canonical documentation language.
 
 ## Why Pathly + IaC platforms?
 
-[Pathly](https://pathlyhq.com) monitors customer journeys (HTTP and browser) from multiple regions, tracks error budgets and fires webhooks on failure. Declaring Pathly resources in Terraform means:
+[Pathly](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms) monitors customer journeys (HTTP and browser) from multiple regions, tracks error budgets and fires webhooks on failure. Declaring Pathly resources in Terraform means:
 
 - the same PR that changes a service can update its probe and SLA objective
 - `PATHLY_API_TOKEN` stays in the platform secret store — never in git
 - plans and applies are audited by Spacelift, Env0 or Scalr
 
-Full API reference: [pathlyhq.com/en/developers](https://pathlyhq.com/en/developers).
+Full API reference: [pathlyhq.com/en/developers](https://pathlyhq.com/en/developers?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms).
 
 ## Platform comparison
 
@@ -62,7 +64,7 @@ resource "pathly_scenario" "home" {
 }
 ```
 
-Create an API token in the [Pathly console](https://pathlyhq.com) and store it as a **secret** named `PATHLY_API_TOKEN` on your platform. Details: [developers EN](https://pathlyhq.com/en/developers) · [developers FR](https://pathlyhq.com/fr/developers).
+Create an API token in the [Pathly console](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms) and store it as a **secret** named `PATHLY_API_TOKEN` on your platform. Details: [developers EN](https://pathlyhq.com/en/developers?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms) · [developers FR](https://pathlyhq.com/fr/developers?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms).
 
 ## Security
 
@@ -72,9 +74,9 @@ Create an API token in the [Pathly console](https://pathlyhq.com) and store it a
 
 ## Learn more
 
-- Product: [https://pathlyhq.com](https://pathlyhq.com)
-- Developers EN: [https://pathlyhq.com/en/developers](https://pathlyhq.com/en/developers)
-- Developers FR: [https://pathlyhq.com/fr/developers](https://pathlyhq.com/fr/developers)
+- Product: [https://pathlyhq.com](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms)
+- Developers EN: [https://pathlyhq.com/en/developers](https://pathlyhq.com/en/developers?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms)
+- Developers FR: [https://pathlyhq.com/fr/developers](https://pathlyhq.com/fr/developers?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms)
 
 
 ## Related packages
@@ -86,10 +88,10 @@ Create an API token in the [Pathly console](https://pathlyhq.com) and store it a
 | [pathly-cdktf](https://github.com/pathlyhq/pathly-cdktf) | CDK for Terraform |
 | [pathly-crossplane](https://github.com/pathlyhq/pathly-crossplane) | Crossplane |
 | [pathly-ansible](https://github.com/pathlyhq/pathly-ansible) | Ansible |
-| [Pathly product](https://pathlyhq.com) | [Pathly monitoring](https://pathlyhq.com) |
+| [Pathly product](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms) | [Pathly monitoring](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms) |
 ## About Pathly
 
-[Pathly](https://pathlyhq.com) is synthetic monitoring for agencies and e-commerce: replay the customer journey, catch broken checkouts before your clients call, and keep evidence (screenshot, step, runbook) ready for the invoice. Product: [pathlyhq.com](https://pathlyhq.com) · Developers: [pathlyhq.com/en/developers](https://pathlyhq.com/en/developers) · Status & pricing: [pathlyhq.com/en/pricing](https://pathlyhq.com/en/pricing).
+[Pathly](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms) is synthetic monitoring for agencies and e-commerce: replay the customer journey, catch broken checkouts before your clients call, and keep evidence (screenshot, step, runbook) ready for the invoice. Product: [pathlyhq.com](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms) · Developers: [pathlyhq.com/en/developers](https://pathlyhq.com/en/developers?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms) · Status & pricing: [pathlyhq.com/en/pricing](https://pathlyhq.com/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=pathly-iac-platforms).
 
 ## Author
 
